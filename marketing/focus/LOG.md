@@ -1295,3 +1295,6 @@
 
 ## 2026-11-28 15:26 UTC — run 403 (waiting)
 - Network still blocked (api.pexels.com, huggingface.co refused). Waiting on owner to add Allowed domains in Settings (owner-todo #5).
+
+## 2026-11-28 16:26 UTC — run 404 (waiting)
+- Network still blocked (api.pexels.com, huggingface.co refused). Waiting on owner to add Allowed domains in Settings (owner-todo #5).
