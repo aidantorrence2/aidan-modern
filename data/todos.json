@@ -1,6 +1,6 @@
 {
- "date": "2026-11-30",
- "generated": "2026-11-30T08:50:00Z",
+ "date": "2026-12-01",
+ "generated": "2026-12-01T08:50:00Z",
  "items": [
   {
    "id": "publication-1",
@@ -783,12 +783,12 @@
    "source": "português"
   },
   {
-   "id": "bali-5b",
+   "id": "bali-5c",
    "task": "bali",
    "rank": 4,
    "title": "Set Bali up before arriving on 7-8 December",
    "text": "Bali outreach has started and replies are coming in, so the next milestone is {{a first Bali shoot date confirmed before I land}}.",
-   "note": "A reply to the 'Bali model tests — December' email is already in the inbox.",
+   "note": "Replies to the 'Bali model tests — December' email have come in from Cove Models, MEOW, Solis and C-Heads, among others. Cove Models is waiting to hear who shoots and when.",
    "minutes": 0,
    "source": "photography · Bali"
   },
