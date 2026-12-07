@@ -1,6 +1,6 @@
 {
- "date": "2026-12-06",
- "generated": "2026-12-06T08:50:00Z",
+ "date": "2026-12-07",
+ "generated": "2026-12-07T08:52:00Z",
  "items": [
   {
    "id": "publication-1",
@@ -23,12 +23,12 @@
    "source": "português"
   },
   {
-   "id": "editorials-1",
+   "id": "editorials-5",
    "task": "editorials",
    "rank": 2,
-   "title": "Shoot 2-3 strong Rio editorials before 4 December",
-   "text": "Before I leave Rio I want to have shot {{2 to 3 strong editorials}}.",
-   "note": "Strong means a full story a magazine could run, not a test.",
+   "title": "Finish and pitch the Rio editorials",
+   "text": "The Rio editorials matter because {{they are the stories I pitch to magazines}}.",
+   "note": "No editorials, no publication.",
    "minutes": 0,
    "source": "photography · Rio"
   },
@@ -43,12 +43,12 @@
    "source": "português"
   },
   {
-   "id": "bookings-1",
+   "id": "bookings-6",
    "task": "bookings",
    "rank": 3,
-   "title": "Turn the Rio Meta campaign into steady shoot bookings",
-   "text": "The paid Rio campaign should become {{a steady flow of shoot bookings}}, not just clicks.",
-   "note": "Campaign: rio - website - pt, sending women in Rio to /sign-up-collab-rio.",
+   "title": "Turn city ad campaigns into steady shoot bookings",
+   "text": "City ad campaigns should become {{a steady flow of shoot bookings}}, not just clicks or messages.",
+   "note": "The Rio ads were the first test of this.",
    "minutes": 0,
    "source": "photography · bookings"
   },
@@ -203,12 +203,12 @@
    "source": "português"
   },
   {
-   "id": "editorials-2",
+   "id": "editorials-6",
    "task": "editorials",
    "rank": 2,
-   "title": "Shoot 2-3 strong Rio editorials before 4 December",
-   "text": "My deadline for the Rio editorials is {{4 December}}, the day I leave.",
-   "note": "Count the free shoot days left and give each editorial a date.",
+   "title": "Finish and pitch the Rio editorials",
+   "text": "An editorial counts as done when {{the final edit is delivered and pitched}}, not when the shoot wraps.",
+   "note": "Unedited shoots are the easiest thing to leave behind when you change city.",
    "minutes": 0,
    "source": "photography · Rio"
   },
@@ -223,12 +223,12 @@
    "source": "português"
   },
   {
-   "id": "bookings-2c",
+   "id": "bookings-7",
    "task": "bookings",
    "rank": 3,
-   "title": "Turn the Rio Meta campaign into steady shoot bookings",
-   "text": "The newest Rio ad campaign, a nature-themed Instagram DM campaign, runs at {{$5 a day}} alongside the $2 a day website campaign.",
-   "note": "It is called rio - dm - pt - natureza and went live with 7 ads. An earlier DM ad set went out at $5 a day with 8 ads. The question for all of them is whether they turn into shoots.",
+   "title": "Turn city ad campaigns into steady shoot bookings",
+   "text": "The measure of success for any city campaign is {{booked shoots per week}}, not sign-ups or messages.",
+   "note": "Follow each lead to the end: replied, date set, shot.",
    "minutes": 0,
    "source": "photography · bookings"
   },
@@ -383,12 +383,12 @@
    "source": "português"
   },
   {
-   "id": "editorials-3b",
+   "id": "editorials-8",
    "task": "editorials",
    "rank": 2,
-   "title": "Shoot 2-3 strong Rio editorials before 4 December",
-   "text": "Venues that have said yes to hosting a Rio shoot now include Noi Gastronomia, Aureum and {{Bar Urca}}.",
-   "note": "Rubaiyat and Fasano replied earlier too. A yes from a venue is only worth something once a shoot date is on it.",
+   "title": "Finish and pitch the Rio editorials",
+   "text": "The Rio shooting window closed on {{4 December}}. What counts now is finishing what was shot.",
+   "note": "Unedited shoots are the easiest thing to leave behind when you change city.",
    "minutes": 0,
    "source": "photography · Rio"
   },
@@ -403,12 +403,12 @@
    "source": "português"
   },
   {
-   "id": "bookings-3",
+   "id": "bookings-8",
    "task": "bookings",
    "rank": 3,
-   "title": "Turn the Rio Meta campaign into steady shoot bookings",
-   "text": "The measure of success for the Rio campaign is {{booked shoots per week}}, not sign-ups.",
-   "note": "Follow each sign-up to the end: replied, date set, shot.",
+   "title": "Turn city ad campaigns into steady shoot bookings",
+   "text": "The Rio ad template has now been reused for two more cities: Lisbon and {{Athens}}.",
+   "note": "The Lisbon ad was published in English. The Athens ad was published with its campaign switched off.",
    "minutes": 0,
    "source": "photography · bookings"
   },
@@ -563,12 +563,12 @@
    "source": "português"
   },
   {
-   "id": "editorials-4c",
+   "id": "editorials-9",
    "task": "editorials",
    "rank": 2,
-   "title": "Shoot 2-3 strong Rio editorials before 4 December",
-   "text": "Each Rio editorial needs three things locked: a stylist, an agency model and {{a venue that said yes}}.",
-   "note": "A first editorial was proposed to the stylists for Friday 27 November at Praia Vermelha and Avenida Portugal. Brands now open to lending pieces include Moyó, VYK Handmade and Palha Nordestina.",
+   "title": "Finish and pitch the Rio editorials",
+   "text": "The next milestone for the Rio work is {{a final edit of each shoot, exported and ready to send}}.",
+   "note": "LAZIN, Cartola Mag and REGIA have all said they want to see a Rio editorial.",
    "minutes": 0,
    "source": "photography · Rio"
   },
@@ -583,12 +583,12 @@
    "source": "português"
   },
   {
-   "id": "bookings-4",
+   "id": "bookings-9",
    "task": "bookings",
    "rank": 3,
-   "title": "Turn the Rio Meta campaign into steady shoot bookings",
-   "text": "The Rio campaign sends people to {{/sign-up-collab-rio}}, so that page and my reply speed decide the bookings.",
-   "note": "The next milestone is the first shoot that came from the ad.",
+   "title": "Turn city ad campaigns into steady shoot bookings",
+   "text": "If messages come in from an ad but no shoots happen, the thing to fix is {{how fast and how clearly I follow up}}.",
+   "note": "A lead goes cold within a day or two.",
    "minutes": 0,
    "source": "photography · bookings"
   },
@@ -743,46 +743,6 @@
    "source": "português"
   },
   {
-   "id": "editorials-5",
-   "task": "editorials",
-   "rank": 2,
-   "title": "Shoot 2-3 strong Rio editorials before 4 December",
-   "text": "The Rio editorials matter because {{they are the stories I pitch to magazines}}.",
-   "note": "No editorials, no publication.",
-   "minutes": 0,
-   "source": "photography · Rio"
-  },
-  {
-   "id": "pt-ensaio",
-   "task": "pt-ensaio",
-   "rank": 99,
-   "title": "ensaio = photo shoot / rehearsal",
-   "text": "O {{ensaio}} dura duas horas. (The shoot lasts two hours.)",
-   "note": "",
-   "minutes": 0,
-   "source": "português"
-  },
-  {
-   "id": "bookings-5",
-   "task": "bookings",
-   "rank": 3,
-   "title": "Turn the Rio Meta campaign into steady shoot bookings",
-   "text": "If Rio sign-ups come in but no shoots happen, the thing to fix is {{how fast and how clearly I follow up}}.",
-   "note": "A sign-up goes cold within a day or two.",
-   "minutes": 0,
-   "source": "photography · bookings"
-  },
-  {
-   "id": "pt-semana",
-   "task": "pt-semana",
-   "rank": 99,
-   "title": "semana = week",
-   "text": "Estou livre na {{semana}} que vem. (I'm free next week.)",
-   "note": "",
-   "minutes": 0,
-   "source": "português"
-  },
-  {
    "id": "bali-5c",
    "task": "bali",
    "rank": 4,
@@ -793,11 +753,11 @@
    "source": "photography · Bali"
   },
   {
-   "id": "pt-bom",
-   "task": "pt-bom",
+   "id": "pt-ensaio",
+   "task": "pt-ensaio",
    "rank": 99,
-   "title": "bom = good",
-   "text": "O resultado ficou muito {{bom}}. (The result turned out really good.)",
+   "title": "ensaio = photo shoot / rehearsal",
+   "text": "O {{ensaio}} dura duas horas. (The shoot lasts two hours.)",
    "note": "",
    "minutes": 0,
    "source": "português"
@@ -813,11 +773,11 @@
    "source": "apps · dating photos"
   },
   {
-   "id": "pt-legal",
-   "task": "pt-legal",
+   "id": "pt-semana",
+   "task": "pt-semana",
    "rank": 99,
-   "title": "legal = cool / nice",
-   "text": "Que {{legal}}! Adorei. (How cool! I loved it.)",
+   "title": "semana = week",
+   "text": "Estou livre na {{semana}} que vem. (I'm free next week.)",
    "note": "",
    "minutes": 0,
    "source": "português"
@@ -833,31 +793,11 @@
    "source": "apps · accountability"
   },
   {
-   "id": "pt-lindo",
-   "task": "pt-lindo",
+   "id": "pt-bom",
+   "task": "pt-bom",
    "rank": 99,
-   "title": "lindo = beautiful",
-   "text": "Ficou {{lindo}}. (It turned out beautiful.)",
-   "note": "",
-   "minutes": 0,
-   "source": "português"
-  },
-  {
-   "id": "editorials-6",
-   "task": "editorials",
-   "rank": 2,
-   "title": "Shoot 2-3 strong Rio editorials before 4 December",
-   "text": "An editorial counts as done when {{the final edit is delivered and pitched}}, not when the shoot wraps.",
-   "note": "Unedited shoots are the easiest thing to leave behind when you change city.",
-   "minutes": 0,
-   "source": "photography · Rio"
-  },
-  {
-   "id": "pt-pronto",
-   "task": "pt-pronto",
-   "rank": 99,
-   "title": "pronto = ready",
-   "text": "Você está {{pronta}}? (Are you ready? (to a woman))",
+   "title": "bom = good",
+   "text": "O resultado ficou muito {{bom}}. (The result turned out really good.)",
    "note": "",
    "minutes": 0,
    "source": "português"
@@ -873,11 +813,11 @@
    "source": "apps · dating photos"
   },
   {
-   "id": "pt-perto",
-   "task": "pt-perto",
+   "id": "pt-legal",
+   "task": "pt-legal",
    "rank": 99,
-   "title": "perto = near / close",
-   "text": "O estúdio fica {{perto}} daqui. (The studio is close to here.)",
+   "title": "legal = cool / nice",
+   "text": "Que {{legal}}! Adorei. (How cool! I loved it.)",
    "note": "",
    "minutes": 0,
    "source": "português"
@@ -893,31 +833,11 @@
    "source": "apps · accountability"
   },
   {
-   "id": "pt-longe",
-   "task": "pt-longe",
+   "id": "pt-lindo",
+   "task": "pt-lindo",
    "rank": 99,
-   "title": "longe = far",
-   "text": "É muito {{longe}} para ir a pé. (It's too far to walk.)",
-   "note": "",
-   "minutes": 0,
-   "source": "português"
-  },
-  {
-   "id": "editorials-7",
-   "task": "editorials",
-   "rank": 2,
-   "title": "Shoot 2-3 strong Rio editorials before 4 December",
-   "text": "The Rio location board now holds 185 editorial pins across {{17 spots}}, so each editorial can be given a location before the shoot day.",
-   "note": "Published as the v3 location board. Next is matching a spot to each planned editorial.",
-   "minutes": 0,
-   "source": "photography · Rio"
-  },
-  {
-   "id": "pt-cedo",
-   "task": "pt-cedo",
-   "rank": 99,
-   "title": "cedo = early",
-   "text": "Prefiro começar {{cedo}}. (I prefer to start early.)",
+   "title": "lindo = beautiful",
+   "text": "Ficou {{lindo}}. (It turned out beautiful.)",
    "note": "",
    "minutes": 0,
    "source": "português"
@@ -931,6 +851,46 @@
    "note": "Until the test runs there is nothing to decide on.",
    "minutes": 0,
    "source": "apps · dating photos"
+  },
+  {
+   "id": "pt-pronto",
+   "task": "pt-pronto",
+   "rank": 99,
+   "title": "pronto = ready",
+   "text": "Você está {{pronta}}? (Are you ready? (to a woman))",
+   "note": "",
+   "minutes": 0,
+   "source": "português"
+  },
+  {
+   "id": "pt-perto",
+   "task": "pt-perto",
+   "rank": 99,
+   "title": "perto = near / close",
+   "text": "O estúdio fica {{perto}} daqui. (The studio is close to here.)",
+   "note": "",
+   "minutes": 0,
+   "source": "português"
+  },
+  {
+   "id": "pt-longe",
+   "task": "pt-longe",
+   "rank": 99,
+   "title": "longe = far",
+   "text": "É muito {{longe}} para ir a pé. (It's too far to walk.)",
+   "note": "",
+   "minutes": 0,
+   "source": "português"
+  },
+  {
+   "id": "pt-cedo",
+   "task": "pt-cedo",
+   "rank": 99,
+   "title": "cedo = early",
+   "text": "Prefiro começar {{cedo}}. (I prefer to start early.)",
+   "note": "",
+   "minutes": 0,
+   "source": "português"
   },
   {
    "id": "pt-agora",
