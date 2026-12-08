@@ -1,6 +1,6 @@
 {
- "date": "2026-12-07",
- "generated": "2026-12-07T08:52:00Z",
+ "date": "2026-12-08",
+ "generated": "2026-12-08T08:50:00Z",
  "items": [
   {
    "id": "publication-1",
@@ -63,12 +63,12 @@
    "source": "português"
   },
   {
-   "id": "bali-1",
+   "id": "bali-1b",
    "task": "bali",
    "rank": 4,
-   "title": "Set Bali up before arriving on 7-8 December",
-   "text": "The next city after Rio is {{Bali}}, and the goal is to have it set up before I land.",
-   "note": "Set up means outreach sent, a sign-up page live and ads running before arrival.",
+   "title": "Make Bali produce shoots from the first week",
+   "text": "After Rio, the city is {{Bali}}, and the goal is shoots from the first week instead of starting from zero.",
+   "note": "Outreach went out before arrival, so replies were already waiting.",
    "minutes": 0,
    "source": "photography · Bali"
   },
@@ -246,7 +246,7 @@
    "id": "bali-2",
    "task": "bali",
    "rank": 4,
-   "title": "Set Bali up before arriving on 7-8 December",
+   "title": "Make Bali produce shoots from the first week",
    "text": "Setting Bali up before arriving matters because {{the first week is otherwise lost to waiting on replies}}.",
    "note": "Rio showed how long agencies, venues and magazines take to answer.",
    "minutes": 0,
@@ -423,12 +423,12 @@
    "source": "português"
   },
   {
-   "id": "bali-3",
+   "id": "bali-6",
    "task": "bali",
    "rank": 4,
-   "title": "Set Bali up before arriving on 7-8 December",
-   "text": "I arrive in Bali around {{7 or 8 December}}, so the outreach has to go out while I am still in Brazil.",
-   "note": "Agencies, venues and models need lead time.",
+   "title": "Make Bali produce shoots from the first week",
+   "text": "My base for the Bali stay is the Seseh, Cemagi, Pererenan and {{Canggu}} corridor.",
+   "note": "Shoots, models and venues within reach of that corridor are the practical ones.",
    "minutes": 0,
    "source": "photography · Bali"
   },
@@ -606,7 +606,7 @@
    "id": "bali-4",
    "task": "bali",
    "rank": 4,
-   "title": "Set Bali up before arriving on 7-8 December",
+   "title": "Make Bali produce shoots from the first week",
    "text": "Bali is set up when it has three things: outreach sent, a sign-up page and {{a paid campaign pointing at it}}.",
    "note": "The site already has a Bali sign-up page (/sign-up-bali). Rio's kit is the model: /sign-up-collab-rio plus the rio - website - pt campaign.",
    "minutes": 0,
@@ -743,11 +743,11 @@
    "source": "português"
   },
   {
-   "id": "bali-5c",
+   "id": "bali-5d",
    "task": "bali",
    "rank": 4,
-   "title": "Set Bali up before arriving on 7-8 December",
-   "text": "Bali outreach has started and replies are coming in, so the next milestone is {{a first Bali shoot date confirmed before I land}}.",
+   "title": "Make Bali produce shoots from the first week",
+   "text": "Bali outreach has produced replies, so the next milestone is {{a first Bali shoot date confirmed}}.",
    "note": "Replies to the 'Bali model tests — December' email have come in from Cove Models, MEOW, Solis and C-Heads, among others. Cove Models is waiting to hear who shoots and when.",
    "minutes": 0,
    "source": "photography · Bali"
