@@ -2267,3 +2267,7 @@
 
 ## 2026-12-12 09:26 UTC — run 726 (waiting)
 - Network still blocked (api.pexels.com, huggingface.co refused). Waiting on owner to add Allowed domains in Settings (owner-todo #5).
+
+## 2026-12-12 11:26 UTC — run 727 (waiting)
+- The 10:26 firing was queued while the worker restarted and is folded into this run (no separate step taken).
+- Network still blocked (api.pexels.com, huggingface.co refused). Waiting on owner to add Allowed domains in Settings (owner-todo #5).
