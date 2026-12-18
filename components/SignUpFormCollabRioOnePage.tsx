@@ -188,7 +188,6 @@ const proofImages = [
   '/images/rio_sexy_web/ablay-11944-KODAK-ULTRAMAX-400-2.jpg',
   '/images/rio_sexy_web/kristinaiskitty-DSC_0964.jpg',
   '/images/rio_sexy_web/ximena-ps-heal-DSC_0309.jpg',
-  '/images/rio_sexy_web/aloyouiii-000055400001.jpg',
 ]
 
 
